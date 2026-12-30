@@ -1,4 +1,4 @@
-#include "table_lines_view.h"
+#include "../include/table_lines_view.h"
 #include <escher/palette.h>
 
 namespace Atomic {

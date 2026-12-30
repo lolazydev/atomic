@@ -1,6 +1,6 @@
-#include "app.h"
+#include "../include/app.h"
 #include "apps/apps_container.h"
-#include "atomic_icon.h"
+#include "../atomic_icon.h"
 #include "apps/i18n.h"
 #include <assert.h>
 #include <escher/app.h>

@@ -1,4 +1,4 @@
-#include "atomic_cell.h"
+#include "../include/atomic_cell.h"
 #include <assert.h>
 #include <escher/palette.h>
 

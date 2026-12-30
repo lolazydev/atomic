@@ -1,4 +1,4 @@
-#include "atom_info.h"
+#include "../include/atom_info.h"
 #include "kandinsky/color.h"
 #include "kandinsky/rect.h"
 #include <poincare/integer.h>

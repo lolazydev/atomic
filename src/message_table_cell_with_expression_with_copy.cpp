@@ -1,4 +1,4 @@
-#include "message_table_cell_with_expression_with_copy.h"
+#include "../include/message_table_cell_with_expression_with_copy.h"
 
 void MessageTableCellWithExpressionWithCopy::setLayoutWithCopy(Poincare::Layout layout) {
   setLayout(layout);
