@@ -1,5 +1,5 @@
-#include "table_controller.h"
-#include "app.h"
+#include "../include/table_controller.h"
+#include "../include/app.h"
 #include "../apps_container.h"
 #include <escher/palette.h>
 

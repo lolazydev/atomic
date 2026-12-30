@@ -15,4 +15,4 @@ apps_src += $(addprefix apps/atomic/src/,\
 
 i18n_files += $(call i18n_with_universal_for,atomic/i18n/base) $(call i18n_with_universal_for,atomic/i18n/atomsName)
 
-$(eval $(call depends_on_image,apps/atomic/src/app.cpp,apps/atomic/asset/atomic_icon.png))
+$(eval $(call depends_on_image,apps/atomic/src/app.cpp,apps/atomic/atomic_icon.png))

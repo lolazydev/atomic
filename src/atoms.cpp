@@ -1,4 +1,4 @@
-#include "atoms.h"
+#include "../include/atoms.h"
 
 const AtomDef atomsdefs[APPS_ATOMS_NBATOMS] = {
     {1,0,0,REACTIVE_NONMETAL,I18n::Message::AtomName_Hydrogen,"H",0,1.007975,2.2,1312},

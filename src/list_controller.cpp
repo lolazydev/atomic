@@ -1,4 +1,4 @@
-#include "list_controller.h"
+#include "../include/list_controller.h"
 #include <poincare_layouts.h>
 #include <poincare_nodes.h>
 #include <poincare/float.h>
