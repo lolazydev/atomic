@@ -2,7 +2,7 @@
 #define ATOMIC_TABLE_CONTROLLER_H
 
 #include <escher.h>
-#include "../shared/ok_view.h"
+#include "../../shared/ok_view.h"
 #include "atomic_cell.h"
 #include "atom_info.h"
 #include "table_lines_view.h"

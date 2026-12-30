@@ -1,10 +1,10 @@
 #ifndef ATOMIC_APP_H
 #define ATOMIC_APP_H
 
-#include "../shared/shared_app.h"
+#include "../../shared/shared_app.h"
 #include "table_controller.h"
 #include <escher.h>
-#include "../shared/poincare_local_pool.h"
+#include "../../shared/poincare_local_pool.h"
 
 namespace Atomic {
 
